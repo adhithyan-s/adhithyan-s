@@ -27,17 +27,6 @@
   <sub><b>Available now</b> for part-time roles and summer internships (Stamp 2 student visa) · <b>Full-time from March 2028</b>, eligible for Stamp 1G graduate permission, no sponsorship needed</sub>
 </p>
 
-<br/>
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h2>100+</h2>production issues resolved on<br/>Expedia's booking platforms</td>
-    <td align="center" width="25%"><h2>750K+</h2>housing records in a<br/>serverless AWS data lake</td>
-    <td align="center" width="25%"><h2>268</h2>automated tests<br/>across 3 projects</td>
-    <td align="center" width="25%"><h2>&lt; $3</h2>a month to run my<br/>AWS pipeline in production</td>
-  </tr>
-</table>
-
 ## About me
 
 I'm a software engineer turned data engineer. For **2+ years at IBS Software** I worked on **Expedia's Activities and Flights platforms**, tracing broken bookings, pricing mismatches and timezone bugs through SQL, Java services and REST integrations until I found the root cause. That taught me what bad data costs in production.
@@ -107,7 +96,7 @@ Now I build the other side: **data pipelines and ML systems that are tested, che
 ## Education
 
 **MSc Computer Science (Data Science)** · Technological University Dublin · *Sep 2026 – Mar 2028*<br/>
-<sub>Databases · Data Visualization · Machine Learning · Deep Learning · NLP</sub>
+<sub>Databases · Data Visualization · Machine Learning · Deep Learning</sub>
 
 **B.Tech Computer Science and Engineering** · APJ Abdul Kalam Technological University · *2019 – 2023*<br/>
 <sub>First Class with Distinction · CGPA 8.07 / 10</sub>
