@@ -15,13 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: "Generate snake SVGs (Violet dusk: violet heat, indigo or white snake)"
+      - name: "Generate snake SVGs (Deep teal: teal heat, deep-teal or white snake)"
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#1e1b2e&color_dots=#ebedf0,#ddd6fe,#b39cfb,#8b5cf6,#5b21b6
-            dist/snake-dark.svg?color_snake=#ffffff&color_dots=#161b22,#2e2350,#4c3a8a,#7c5ce0,#a78bfa
+            dist/snake.svg?color_snake=#0f2a2e&color_dots=#ebedf0,#b8ece3,#5fd3c1,#14b8a6,#0f766e
+            dist/snake-dark.svg?color_snake=#ffffff&color_dots=#161b22,#0d3b37,#11665d,#14a394,#2dd4bf
 
       - name: Push SVGs to the "output" branch
         uses: crazy-max/ghaction-github-pages@v4
