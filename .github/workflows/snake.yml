@@ -15,13 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate snake SVGs (violet grid, neon-pink snake)
+      - name: Generate snake SVGs (Wada palette: blue-violet grid, Venice-green snake)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#F72585&color_dots=#ece6f9,#c9b6f2,#a07ef0,#7b2ff7,#3a0ca3
-            dist/snake-dark.svg?color_snake=#F72585&color_dots=#161b22,#2a1065,#4c1d95,#7b2ff7,#00f0ff
+            dist/snake.svg?color_snake=#62C6BF&color_dots=#ebedf0,#d7d1ee,#a99bdc,#6450a1,#3e3170
+            dist/snake-dark.svg?color_snake=#62C6BF&color_dots=#161b22,#2b2450,#4a3c80,#6450a1,#9d8fdb
 
       - name: Push SVGs to the "output" branch
         uses: crazy-max/ghaction-github-pages@v4
